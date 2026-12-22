@@ -1,8 +1,8 @@
 {
- "versao": "0.3.0",
- "arquivo": "Vusk-Vision_0.3.0_x64-setup.exe",
- "sha256": "7e1d74b940b7175c8bb49db27c1c01c29e9d05c63f9504824c299253db106821",
- "tamanho": 4550105,
- "publicado_em": "2026-12-22T02:34:41.633Z",
- "url": "https://github.com/BernardoVusk/vusk-vision-releases/releases/download/v0.3.0/Vusk-Vision_0.3.0_x64-setup.exe"
+ "versao": "0.4.0",
+ "arquivo": "Vusk-Vision_0.4.0_x64-setup.exe",
+ "sha256": "dceaba7f6ad7bdc860ca5391103542d6d2f996caf1a5057b1596ab0f45a862d5",
+ "tamanho": 4198380,
+ "publicado_em": "2026-12-22T16:27:01.409Z",
+ "url": "https://github.com/BernardoVusk/vusk-vision-releases/releases/download/v0.4.0/Vusk-Vision_0.4.0_x64-setup.exe"
 }
